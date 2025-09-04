@@ -1,0 +1,10 @@
+# Binaries
+calculator
+*.exe
+
+# IDE files
+.vscode/
+.idea/
+
+# Go modules cache
+/go.sum
